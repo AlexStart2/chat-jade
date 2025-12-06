@@ -49,7 +49,7 @@ public class ChatUserAgent extends Agent {
         }
 
 
-        addBehaviour(new TickerBehaviour(this, 20000) {
+        addBehaviour(new TickerBehaviour(this, 5000) {
             @Override
             protected void onTick() {
                 searchForAgents();

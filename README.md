@@ -63,7 +63,7 @@ pip install -r requirements.txt
 ### Step 2: Launch the Application
 No complex commands required. The project includes a Java Launcher.
 
-* Open the project in your IDE (IntelliJ / Eclipse).
+* Open/Import the project in your IDE (IntelliJ / Eclipse).
 
 * Run the MainLauncher.java class.
 
