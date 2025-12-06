@@ -1,0 +1,27 @@
+# IDE files
+.idea/
+*.iml
+.settings/
+*.vscode/
+
+# Java Build Artifacts
+out/
+bin/
+classes/
+target/
+*.class
+
+# Python Virtual Environment (FOARTE IMPORTANT SĂ NU FIE URCAT)
+python_brain/venv/
+python_brain/.venv/
+python_brain/__pycache__/
+*.pyc
+
+# Logs & History (Date personale/runtime)
+Chat_Logs/
+*.log
+history_*.txt
+
+# --- JADE Runtime Temp Files ---
+APDescription.txt
+MTPs-Main-Container.txt
